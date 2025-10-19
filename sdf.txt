@@ -1,0 +1,1 @@
+<h2>Requires a 64-bit processor and operating system <br> OS: Windows 10 (64 bit) <br> Processor: Intel Core i5-2300 @ 2.8 GHz or AMD Ryzen 3 1200 @ 3.1GHz or AMD FX-8350 @ 4.2GHz <br>Memory: 4GB RAM <br>Graphics: Nvidia GeForce GTX 780 or AMD HD 7950 with 3GB VRAM minimum (Support of Vulkan 1.1 required) <br> Storage: 2 GB available space</h2>
